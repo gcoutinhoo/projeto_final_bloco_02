@@ -19,7 +19,9 @@ export class CategoriaService {
             nivelDescricao:
                 categoria.nivelprocura === 1 ? "Alto" :
                 categoria.nivelprocura === 2 ? "Médio" :
-                "Baixo"
+                "Baixo",
+            
+                relations: ['produtos'],
         }));
     }
 
@@ -37,7 +39,8 @@ export class CategoriaService {
             nivelDescricao:
                 categoria.nivelprocura === 1 ? "Alto" :
                 categoria.nivelprocura === 2 ? "Médio" :
-                "Baixo"
+                "Baixo",
+                relations: ['produtos'],
         };
     }
 
@@ -57,7 +60,8 @@ export class CategoriaService {
             nivelDescricao:
                 categoria.nivelprocura === 1 ? "Alto" :
                 categoria.nivelprocura === 2 ? "Médio" :
-                "Baixo"
+                "Baixo",
+                relations: ['produtos'],
         }));
     }
 
